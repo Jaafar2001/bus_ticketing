@@ -1,0 +1,14 @@
+{
+    "name": "jaafar2001/bus-ticketing",
+    "description": "Online bus ticketing system",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo_mysql": "*",
+        "ext-curl": "*",
+        "ext-mbstring": "*",
+        "dompdf/dompdf": "^3.0",
+        "chillerlan/php-qrcode": "^5.0"
+    },
+    "config": { "platform": { "php": "8.1.10" }, "sort-packages": true }
+}
